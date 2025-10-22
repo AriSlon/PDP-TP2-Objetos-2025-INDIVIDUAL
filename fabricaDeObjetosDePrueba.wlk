@@ -13,28 +13,23 @@ object fabrica {
 	 * self.fechaPublicacion() como fecha de publicación del mismo
 	 */ 
 	method crearPublicacionPublica() {
-		self.error("Falta implementar")
-		return "cambiame por el objeto que corresponda"
+		return  new Publicacion(modoDePrivacidad = publica, creador = self.creador(), fechaPublicacion = self.fechaPublicacion())
+
 	}
 	method crearPublicacionPrivada() {
-		self.error("Falta implementar")
-		return "cambiame por el objeto que corresponda"
+		return new Publicacion(modoDePrivacidad = privada, creador = self.creador(), fechaPublicacion = self.fechaPublicacion())
 	}
 	method crearHistoriaPublica() {
-		self.error("Falta implementar")
-		return "cambiame por el objeto que corresponda"
+		return new Historia(modoDePrivacidad = publica, creador = self.creador(), fechaPublicacion = self.fechaPublicacion())
 	}
 	method crearHistoriaPrivada() {
-		self.error("Falta implementar")
-		return "cambiame por el objeto que corresponda"
+		return new Historia(modoDePrivacidad = privada, creador = self.creador(), fechaPublicacion = self.fechaPublicacion())
 	}
 	method crearPublicacionSecreta(usuariosRestringidos) {
-		self.error("Falta implementar")
-		return "cambiame por el objeto que corresponda"
+		return new Publicacion(modoDePrivacidad = new Secreta(contactosRestringidos = usuariosRestringidos), creador = self.creador(), fechaPublicacion = self.fechaPublicacion())
 	}
 	method crearHistoriaSecreta(usuariosRestringidos) {
-		self.error("Falta implementar")
-		return "cambiame por el objeto que corresponda"
+		return new Historia(modoDePrivacidad = new Secreta(contactosRestringidos = usuariosRestringidos), creador = self.creador(), fechaPublicacion = self.fechaPublicacion())
 	}
 	
 	// Otros métodos convenientes que se usan desde las pruebas
